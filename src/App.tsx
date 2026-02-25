@@ -18,7 +18,7 @@ export default function Gallery() {
   const [index, setIndex] = useState(0);
   const [expanded, setExpanded] = useState(false);
 
-  // Safety check
+  
   if (!softwareDeveloperList || softwareDeveloperList.length === 0) {
     return <Typography sx={{ p: 4, textAlign: 'center' }}>Loading data...</Typography>;
   }
@@ -50,7 +50,7 @@ export default function Gallery() {
   let softwareDeveloper = softwareDeveloperList[index];
 
   return (
-    // Requirement 5: Responsive Layout using Container
+    
     <Container maxWidth="sm" sx={{ py: 4 }}>
       
       {/* Requirement 2: Category-Based Heading & Identification */}
